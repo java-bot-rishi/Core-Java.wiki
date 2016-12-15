@@ -3,6 +3,7 @@
 ## 1. Core Java Programming Introduction of Java
 
 Introduction to Java\n
+
 Download and install JDK/JRE (Environment variables set up)
 The JDK Directory Structure
 First Java Program through command prompt
