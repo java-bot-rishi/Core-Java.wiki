@@ -1,4 +1,4 @@
-# # Core Java Concepts!
+# Core Java Concepts!
 
 1. Core Java Programming Introduction of Java
 
