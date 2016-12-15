@@ -2,11 +2,11 @@
 
 ## 1. Core Java Programming Introduction of Java
 
-#### 1.1 Introduction to Java  
-#### 1.2 Download and install JDK/JRE (Environment variables set up)
-#### 1.3 The JDK Directory Structure
-#### 1.4 First Java Program through command prompt
-#### 1.5 First Java Program through Eclipse
+**1.1 Introduction to Java**    
+**1.2 Download and install JDK/JRE (Environment variables set up)**    
+**1.3 The JDK Directory Structure**    
+**1.4 First Java Program through command prompt**    
+**1.5 First Java Program through Eclipse**    
 
 ## 2. Data types and Operators
 
