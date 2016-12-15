@@ -13,24 +13,24 @@
 **2.1 Primitive Datatypes, Declarations, Ranges**    
 **2.2 Variable Names Conventions**    
 **2.3 Numeric Literals, Character Literals**  
-**String Literals**    
-**Arrays(One dimensional; two- dimensional)**    
-**Array of Object References**    
-**Accessing arrays, manipulating arrays**    
-**Enumerated Data Types**    
-**Non-Primitive Datatypes**    
-**Defining a class, variable and method in Java**    
-**Method Signature; method calls**    
-**Assignment Operator**    
-**Arithmetic Operators**    
-**Relational Operators**    
-**Logical Operators**    
-**Conditional Operators**    
-**Operator Precedence**    
-**Implicit Type Conversions**    
-**Upcasting and downcasting**    
-**Strict typing**    
-**Type conversion**    
+**2.4 String Literals**    
+**2.5 Arrays(One dimensional; two- dimensional)**    
+**2.6 Array of Object References**    
+**2.7 Accessing arrays, manipulating arrays**    
+**2.8 Enumerated Data Types**    
+**2.9 Non-Primitive Datatypes**    
+**2.10 Defining a class, variable and method in Java**    
+**2.11 Method Signature; method calls**    
+**2.12 Assignment Operator**    
+**2.13 Arithmetic Operators**    
+**2.14 Relational Operators**    
+**2.15 Logical Operators**    
+**2.16 Conditional Operators**    
+**2.17 Operator Precedence**    
+**2.18 Implicit Type Conversions**    
+**2.19 Upcasting and downcasting**    
+**2.20 Strict typing**    
+**2.21 Type conversion**    
 
 ## 3. Control Flow statements
 
