@@ -232,6 +232,45 @@
 
 ## 21. Debugging of Java Programs in Eclipse.
 
+## 22 New major features in each Java release
+
+* Java 4
+Assertion
+* Java 5
+for-each loop
+varargs
+static import
+Autoboxing and Unboxing
+Enums
+Covariant return type
+Annotation
+Generics
+* Java 6
+JDBC 4.0
+Rhino (Java Script Engine)
+Console class
+* Java 7
+Diamond Operator
+Using String in switch statement
+Automatic Resource Management
+Numeric literals with underscores
+Multi-catch feature
+New File API (NIO2.0)
+Working with path
+File change notification
+Fork and Join
+Supporting Dynamism
+invokedynamic
+java.lang.invoke
+* Java 8
+Lambda Expressions
+Stream Collection Types (java.util.stream)
+Functional Interface (java.util.function)
+Nashorn - node.js on JVM
+Date/Time Changes (java.time)
+Type annotation
+Default Methods
+
 Useful Links:
 
 [Core-Java-minimal](http://www.journaldev.com/7153/core-java-tutorial)  
