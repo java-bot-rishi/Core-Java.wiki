@@ -234,5 +234,6 @@
 
 Useful Links:
 
+[Core-Java-minimal](http://www.journaldev.com/7153/core-java-tutorial)  
 [Core-Java-Topics](http://java.meritcampus.com/core-java-topics)   
 [Core-Java](http://javabeginnerstutorial.com/core-java/)
