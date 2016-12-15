@@ -237,7 +237,7 @@
 * **Java 4**  
 Assertion    
 
-* Java 5  
+* **Java 5**  
 for-each loop  
 varargs  
 static import  
@@ -247,12 +247,12 @@ Covariant return type
 Annotation  
 Generics  
 
-* Java 6  
+* **Java 6**  
 JDBC 4.0  
 Rhino (Java Script Engine)  
 Console class  
 
-* Java 7  
+* **Java 7**  
 Diamond Operator  
 Using String in switch statement  
 Automatic Resource Management  
@@ -266,7 +266,7 @@ Supporting Dynamism
 invokedynamic  
 java.lang.invoke  
 
-* Java 8  
+* **Java 8**  
 Lambda Expressions  
 Stream Collection Types (java.util.stream)  
 Functional Interface (java.util.function)  
