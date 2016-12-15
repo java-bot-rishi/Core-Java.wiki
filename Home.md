@@ -8,7 +8,7 @@
 #### 1.4 First Java Program through command prompt
 #### 1.5 First Java Program through Eclipse
 
-2. Data types and Operators
+## 2. Data types and Operators
 
 Primitive Datatypes, Declarations, Ranges
 Variable Names Conventions
@@ -21,21 +21,18 @@ Enumerated Data Types
 Non-Primitive Datatypes
 Defining a class, variable and method in Java
 Method Signature; method calls
+Assignment Operator
+Arithmetic Operators
+Relational Operators
+Logical Operators
+Conditional Operators
+Operator Precedence
+Implicit Type Conversions
+Upcasting and downcasting
+Strict typing
+Type conversion
 
-Expressions in Java
-*Introduction to various operators:
-**Assignment Operator
-**Arithmetic Operators
-**Relational Operators
-**Logical Operators
-**Conditional Operators
-**Operator Precedence
-**Implicit Type Conversions
-**Upcasting and downcasting
-**Strict typing
-**Type conversion
-
-3. Control Flow statements
+## 3. Control Flow statements
 
 Statements and it's various categories in Java
 if, if-else, if-else-if
@@ -46,7 +43,7 @@ The continue Statement; labelled continue statement
 The break Statement; labelled break statement
 return statement
 
-4. OOPS and its application in Java
+## 4. OOPS and its application in Java
 
 Classes and Objects
 Defining a class;Defining instance variables and methods
@@ -73,14 +70,14 @@ Memory management in Java
 Heap
 Stack
 
-5. Packages
+## 5. Packages
 
 Need for packages
 What are packages; package declaration in Java
 Import statement in Java
 How do packages resolve name clashes?
 
-6. Miscellaneous
+## 6. Miscellaneous
 
 Var-Args
 Reference variables, local variables, instance variables
@@ -88,14 +85,14 @@ Memory allocations to variables
 Double equals operator(==) operator for primitives and objects
 toString() method on an object
 
-7. Statics
+## 7. Statics
 
 Static variables and methods
 Static imports
 Static initialization blocks; instance intialization blocks
 Static concept in inheritance
 
-8. Constructors
+## 8. Constructors
 
 What are Constructors?
 Properties of Constructors
@@ -106,7 +103,7 @@ this call; super call for constructors
 Constructors for Enumerated Data Types
 Constructors concept for Abstract classes and interfaces
 
-9. Exceptions in Java
+## 9. Exceptions in Java
 
 What are Exceptions?
 Need for exceptions
@@ -123,7 +120,7 @@ Assertions
 What are Assertions?
 Enabling and disabling assertions in development environment
 
-10. Strings in Java
+## 10. Strings in Java
 
 What are Strings?
 String heap memory and Constant Pool memory
@@ -133,7 +130,7 @@ Method APIs on String; operations on Strings
 Mutability of String Objects - StringBuilder and StringBuffer
 Splitting of Strings and StringTokenizer class
 
-11. Collection Framework in Java
+## 11. Collection Framework in Java
 
 The Collections Framework
 The Set Interface
@@ -151,13 +148,13 @@ overriding equals and hashCode methods in Java
 New Collections added in Java 1.6
 Primitive wrapper classes and all its method APIs
 
-12. Generics
+## 12. Generics
 
 Generics for Collections
 Generics for class
 Generics for methods
 
-13. Input-Output in Java
+## 13. Input-Output in Java
 
 What is a stream?
 Overview of Streams
@@ -167,7 +164,7 @@ Reading a file; writing to a file usinf various APIs
 Reading User input from console
 PrintWriter Class
 
-14. Serialization
+## 14. Serialization
 
 Object Serialization
 Serializable Interface
@@ -176,7 +173,7 @@ ObjectInputStream and ObjectOutput
 Transient Fields
 readObject and writeObject
 
-15. Inner Classes
+## 15. Inner Classes
 
 Inner Classes
 Member Classes
@@ -184,7 +181,7 @@ Local Classes
 Anonymous Classes
 Static Nested Classes
 
-16. Threads in Java
+## 16. Threads in Java
 
 Non-Threaded Applications
 Threaded Applications
@@ -195,7 +192,7 @@ States of a Thread
 Sychronization for threads; static and non-static synchronized methods; blocks; concept of object and class locks
 Coordination between threads - wait, notify and notifyAll methods for inter-thread communication
 
-17. Applets
+## 17. Applets
 
 What are applets?
 Need for Applets
@@ -204,7 +201,7 @@ Applet API heirarchy
 Life Cycle of an applet
 Even Handlers for applets, mouse events, click events
 
-18. Swing GUI
+## 18. Swing GUI
 
 Introduction to AWT
 Introduction to Swing GUI
@@ -214,7 +211,7 @@ Swing GUI Components
 Event Handlers for Swing
 Sample Calculator application using Swing GUI and Swing Event handling
 
-19. JDBC
+## 19. JDBC
 
 What is JDBC; introduction
 JDBC features
@@ -225,7 +222,7 @@ CRUD Operations with JDBC
 Statement types in JDBC
 Types of Rowset, ResultSet in JDBC
 
-20. Access Modifers in Java
+## 20. Access Modifers in Java
 
 What are access modifiers?
 Default
@@ -233,4 +230,4 @@ Protected
 Private
 Public
 
-21. Debugging of Java Programs in Eclipse.
+## 21. Debugging of Java Programs in Eclipse.
