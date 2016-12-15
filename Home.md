@@ -10,7 +10,7 @@
 
 ## 2. Data types and Operators
 
-**2.1 Primitive Datatypes, Declarations, Ranges  **  
+*2.1 Primitive Datatypes, Declarations, Ranges  *  
 **2.2 Variable Names Conventions  **  
 Numeric Literals, Character Literals
 String Literals
