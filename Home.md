@@ -12,7 +12,7 @@
 
 *2.1 Primitive Datatypes, Declarations, Ranges  *  
 **2.2 Variable Names Conventions  **  
-Numeric Literals, Character Literals
+**Numeric Literals, Character Literals**
 String Literals
 Arrays(One dimensional; two- dimensional)
 Array of Object References
