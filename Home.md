@@ -1,6 +1,6 @@
 # Core Java Concepts!
 
-1. Core Java Programming Introduction of Java
+## 1. Core Java Programming Introduction of Java
 
 Introduction to Java; features of Java
 Comparison with C and C++
