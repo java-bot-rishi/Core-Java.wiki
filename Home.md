@@ -2,8 +2,7 @@
 
 ## 1. Core Java Programming Introduction of Java
 
-Introduction to Java; features of Java
-Comparison with C and C++
+Introduction to Java
 Download and install JDK/JRE (Environment variables set up)
 The JDK Directory Structure
 First Java Program through command prompt
