@@ -234,7 +234,7 @@
 
 ## 22 New major features in each Java release
 
-* Java 4  
+*** Java 4  **
 Assertion    
 
 * Java 5  
