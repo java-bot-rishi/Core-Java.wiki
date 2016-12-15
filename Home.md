@@ -22,18 +22,18 @@ Non-Primitive Datatypes
 Defining a class, variable and method in Java
 Method Signature; method calls
 
-Expressions in Java; introduction to various operators
-
-Assignment Operator
-Arithmetic Operators
-Relational Operators
-Logical Operators
-Conditional Operators
-Operator Precedence
-Implicit Type Conversions
-Upcasting and downcasting
-Strict typing
-Type conversion
+Expressions in Java
+*Introduction to various operators:
+**Assignment Operator
+**Arithmetic Operators
+**Relational Operators
+**Logical Operators
+**Conditional Operators
+**Operator Precedence
+**Implicit Type Conversions
+**Upcasting and downcasting
+**Strict typing
+**Type conversion
 
 3. Control Flow statements
 
